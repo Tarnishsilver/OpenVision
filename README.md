@@ -13,7 +13,7 @@ Bring multimodal vision to OpenCode. Analyze screenshots, generate images, perfo
 ## Prerequisites
 
 - Node.js 22+
-- NVIDIA API key from [build.nvidia.com](https://build.nvidia.com/black-forest-labs/flux-1-dev)
+- NVIDIA API key from [build.nvidia.com](https://build.nvidia.com/black-forest-labs/flux_1-dev)
 
 ## Installation
 
